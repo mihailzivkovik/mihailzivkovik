@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Mihail Zhivkovikj</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('typed-page-theme');
+        if (saved === 'dark' || (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'background': '#F4F3F7',
+        'surface': '#FAF9FD',
+        'on-background': '#1B1B1B',
+        'on-surface-muted': '#46464A',
+        'primary': '#1B1B1B',
+        'on-primary': '#F4F3F7',
+        'accent': '#A3201B',
+        'on-accent': '#FAF9FD',
+        'highlight': '#E3E2E6',
+        'on-highlight': '#1B1B1B',
+        'border': '#1B1B1B',
+        'rule': '#C7C6CA',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'unit': '4px',
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '40px',
+        '2xl': '64px',
+        'gutter': '24px',
+        'margin-mobile': '16px',
+        'container-max': '1040px',
+        'measure': '42rem',
+      },
+      fontFamily: {
+        'display': ['"Courier Prime"', 'sans-serif'],
+        'headline': ['"Courier Prime"', 'sans-serif'],
+        'body': ['"Lora"', 'sans-serif'],
+        'mono': ['"Courier Prime"', 'monospace'],
+        'label': ['"Courier Prime"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['56px', { lineHeight: '1.1', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '1.1', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '1.2', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '1.3', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '1.7', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.65', fontWeight: '400' }],
+        'mono-md': ['15px', { lineHeight: '1.6', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '1.4', letterSpacing: '0.08em', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    :root {
+      --c-bg: #F4F3F7;
+      --c-surface: #FAF9FD;
+      --c-on-bg: #1B1B1B;
+      --c-muted: #46464A;
+      --c-primary: #1B1B1B;
+      --c-on-primary: #F4F3F7;
+      --c-accent: #A3201B;
+      --c-on-accent: #FAF9FD;
+      --c-highlight: #E3E2E6;
+      --c-on-highlight: #1B1B1B;
+      --c-border: #1B1B1B;
+      --c-rule: #C7C6CA;
+    }
+    html[data-theme="dark"] {
+      --c-bg: #101114;
+      --c-surface: #1A1B1F;
+      --c-on-bg: #E9E7EC;
+      --c-muted: #ABABAF;
+      --c-primary: #E9E7EC;
+      --c-on-primary: #101114;
+      --c-accent: #F27D6C;
+      --c-on-accent: #101114;
+      --c-highlight: #2F3034;
+      --c-on-highlight: #E9E7EC;
+      --c-border: #E9E7EC;
+      --c-rule: #3A3B3F;
+    }
+    html[data-theme="dark"] body,
+    html[data-theme="dark"] .bg-background { background-color: var(--c-bg); }
+    html[data-theme="dark"] .bg-surface { background-color: var(--c-surface); }
+    html[data-theme="dark"] .text-on-background { color: var(--c-on-bg); }
+    html[data-theme="dark"] .text-on-surface-muted { color: var(--c-muted); }
+    html[data-theme="dark"] .bg-primary { background-color: var(--c-primary); }
+    html[data-theme="dark"] .text-on-primary { color: var(--c-on-primary); }
+    html[data-theme="dark"] .text-accent { color: var(--c-accent); }
+    html[data-theme="dark"] .bg-accent { background-color: var(--c-accent); }
+    html[data-theme="dark"] .border-accent { border-color: var(--c-accent); }
+    html[data-theme="dark"] .decoration-accent { text-decoration-color: var(--c-accent); }
+    html[data-theme="dark"] .bg-highlight { background-color: var(--c-highlight); }
+    html[data-theme="dark"] .text-on-highlight { color: var(--c-on-highlight); }
+    html[data-theme="dark"] .border-border { border-color: var(--c-border); }
+    html[data-theme="dark"] .border-rule { border-color: var(--c-rule); }
+    html[data-theme="dark"] .hover\:bg-accent:hover { background-color: var(--c-accent); }
+    html[data-theme="dark"] .hover\:text-on-accent:hover { color: var(--c-on-accent); }
+    html[data-theme="dark"] .hover\:border-accent:hover { border-color: var(--c-accent); }
+    html[data-theme="dark"] .hover\:bg-highlight:hover { background-color: var(--c-highlight); }
+    html[data-theme="dark"] .hover\:text-on-highlight:hover { color: var(--c-on-highlight); }
+    html[data-theme="dark"] .hover\:text-accent:hover { color: var(--c-accent); }
+  </style>
+</head>
+<body id="top" class="min-h-[1024px] bg-background text-on-background font-body text-body-md flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-md focus:left-md focus:z-50 bg-primary text-on-primary px-md py-sm font-label text-label-md uppercase border border-border rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+    Skip to content
+  </a>
+
+  <header class="w-full border-b border-border bg-background">
+    <div class="max-w-container-max mx-auto px-margin-mobile sm:px-gutter py-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-md">
+      <a href="../home/Home.html" class="font-label text-label-md uppercase text-on-background min-h-[44px] inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+        <span data-design-text-token="label-md">MIHAIL ZHIVKOVIKJ</span>
+      </a>
+      <nav aria-label="Primary navigation" class="flex items-center justify-between sm:justify-end gap-lg">
+        <ul class="flex items-center gap-lg">
+          <li>
+            <a href="../home/Home.html" class="min-h-[44px] px-xs inline-flex items-center font-label text-label-md uppercase text-on-background hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+              <span data-design-text-token="label-md">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="../projects/Projects.html" class="min-h-[44px] px-xs inline-flex items-center font-label text-label-md uppercase text-on-background hover:underline hover:decoration-accent hover:decoration-2 hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+              <span data-design-text-token="label-md">Projects</span>
+            </a>
+          </li>
+          <li>
+            <a href="About.html" aria-current="page" class="min-h-[44px] px-xs inline-flex items-center font-label text-label-md uppercase text-accent underline decoration-accent decoration-2 underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+              <span data-design-text-token="label-md">About</span>
+            </a>
+          </li>
+        </ul>
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle dark mode" aria-pressed="false" class="inline-flex items-center justify-center w-[44px] h-[44px] shrink-0 bg-surface text-on-background border border-border rounded-full font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-highlight hover:text-on-highlight focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+          <span id="theme-toggle-glyph" data-design-text-token="label-md" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1 w-full max-w-container-max mx-auto px-margin-mobile sm:px-gutter">
+
+    <!-- Page Title + Story -->
+    <section class="py-xl sm:py-2xl border-b border-rule flex flex-col items-start gap-lg max-w-measure">
+      <div class="flex flex-col gap-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-accent">§ 1</span>
+        <h1 data-component-id="typography-headline-lg" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-background">About</h1>
+      </div>
+
+      <div class="flex flex-col gap-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">Story</h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-background text-pretty">
+          I am a first-year Computer Science student at the University of Primorska. [One or two sentences on what first drew you to computer science and mathematics.]
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-background text-pretty">
+          [Short paragraph on how you approach learning: reading carefully, writing small programs to test ideas, and checking your own work before moving on.]
+        </p>
+      </div>
+    </section>
+
+    <!-- Outside class -->
+    <section class="py-xl sm:py-2xl border-b border-rule flex flex-col items-start gap-md max-w-measure">
+      <div class="flex flex-col gap-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-accent">§ 2</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">Outside class</h2>
+      </div>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-background text-pretty">
+        When I am away from coursework, I spend time with friends, read, build small personal projects, and pick up new tools at my own pace.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section class="py-xl sm:py-2xl border-b border-rule flex flex-col gap-lg">
+      <div class="flex flex-col gap-xs max-w-measure">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-accent">§ 3</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">Skills</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter max-w-measure">
+        <div class="flex flex-col gap-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-muted">Languages</h3>
+          <ul class="flex flex-col gap-xs font-mono text-mono-md text-on-background">
+            <li data-design-text-token="mono-md">[Language 1]</li>
+            <li data-design-text-token="mono-md">[Language 2]</li>
+            <li data-design-text-token="mono-md">[Language 3]</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-sm">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-muted">Tools</h3>
+          <ul class="flex flex-col gap-xs font-mono text-mono-md text-on-background">
+            <li data-design-text-token="mono-md">[Tool 1]</li>
+            <li data-design-text-token="mono-md">[Tool 2]</li>
+            <li data-design-text-token="mono-md">[Tool 3]</li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-sm md:col-span-2 pt-md border-t border-rule">
+          <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase text-on-surface-muted">Areas of interest</h3>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-xs font-mono text-mono-md text-on-background">
+            <li data-design-text-token="mono-md">Algorithmic problem solving</li>
+            <li data-design-text-token="mono-md">Practical software development</li>
+            <li data-design-text-token="mono-md">Cybersecurity</li>
+            <li data-design-text-token="mono-md">Theoretical computer science</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I'm looking for -->
+    <section class="py-xl sm:py-2xl flex flex-col items-start gap-lg max-w-measure">
+      <div class="flex flex-col gap-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-accent">§ 4</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-background">What I&#39;m looking for</h2>
+      </div>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-background text-pretty">
+        I am looking for a summer internship at a technology company or research opportunities anywhere in the world.
+      </p>
+      <div class="flex flex-wrap items-center gap-md">
+        <a href="cv.pdf" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex flex-nowrap items-center justify-center gap-sm whitespace-nowrap min-h-[48px] px-lg py-md bg-primary text-on-primary border border-border rounded-sm font-label text-label-md uppercase transition-colors duration-state-change ease-state-change hover:bg-accent hover:text-on-accent hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">
+          <span aria-hidden="true" data-design-text-token="label-md">↓</span>
+          <span data-design-text-token="label-md">Download CV</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md font-normal normal-case">(PDF)</span>
+        </a>
+      </div>
+      <div class="font-mono text-mono-md text-on-background flex flex-wrap items-center gap-md">
+        <a href="mailto:example@example.com" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">[email]</a>
+        <span class="text-on-surface-muted" aria-hidden="true">·</span>
+        <a href="#github" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">[GitHub link]</a>
+        <span class="text-on-surface-muted" aria-hidden="true">·</span>
+        <a href="#linkedin" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">[LinkedIn link]</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="w-full border-t border-rule bg-background">
+    <div class="max-w-container-max mx-auto px-margin-mobile sm:px-gutter py-xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-md font-mono text-mono-md text-on-surface-muted">
+      <p data-design-text-token="mono-md">© 2026 Mihail Zhivkovikj</p>
+      <div class="flex flex-wrap items-center gap-md">
+        <a href="mailto:example@example.com" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center text-on-background underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">[email]</a>
+        <span aria-hidden="true">·</span>
+        <a href="#github" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center text-on-background underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">[GitHub link]</a>
+        <span aria-hidden="true">·</span>
+        <a href="#linkedin" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center text-on-background underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">[LinkedIn link]</a>
+        <span aria-hidden="true">·</span>
+        <a href="#top" data-design-text-token="mono-md" class="min-h-[44px] inline-flex items-center text-on-background underline decoration-accent decoration-2 underline-offset-4 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-[3px]">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggleBtn = document.getElementById('theme-toggle');
+      var glyph = document.getElementById('theme-toggle-glyph');
+
+      function syncThemeUI() {
+        var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (toggleBtn) toggleBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+        if (glyph) glyph.textContent = isDark ? '☀' : '☾';
+      }
+
+      syncThemeUI();
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+          var next = isDark ? 'light' : 'dark';
+          if (next === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+          }
+          try {
+            localStorage.setItem('typed-page-theme', next);
+          } catch (e) {}
+          syncThemeUI();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
